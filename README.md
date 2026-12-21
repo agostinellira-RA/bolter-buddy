@@ -1,22 +1,30 @@
-# ⚔️ Bolter Buddy
+# ⚔️ BOLTER BUDDY
+### A Space Marine Caretaking Experience
+*An unofficial Warhammer 40,000 fan project.*
 
-**Un pequeño compañero espacial al servicio del Imperio.**
+**For the Emperor. For the Chapter. For your Buddy.**
 
-Bolter Buddy es un proyecto experimental inspirado en el universo de Warhammer 40,000. Combina mecánicas de cuidado virtual tipo Tamagotchi con una ambientación grimdark, pixel art y elementos narrativos del universo de los Space Marines.
+---
 
-El proyecto permite cuidar a un Marine Espacial, atender sus necesidades, acompañar su evolución y descubrir distintos acontecimientos a lo largo de su servicio al Imperio.
+## 🇬🇧 ENGLISH
 
-## 🛡️ Secciones del proyecto
+### About the Project
 
-El sitio está organizado en tres secciones principales:
+**Bolter Buddy** is a fan-made browser experience inspired by the Warhammer 40,000 universe and classic virtual pet games.
 
-| Sección | Descripción |
-|---|---|
-| **Inicio y Capítulo** | Presentación del proyecto y selección del Marine. |
-| **Cuidado del Marine** | Pantalla principal de interacción y cuidado del Marine. |
-| **Marines Caídos y Traidores** | Registro y consulta de Marines que han caído o sucumbido al Caos. |
+Take care of your own Space Marine, keep him ready for duty, monitor his condition and accompany him throughout his service to the Imperium.
 
-## 📁 Estructura del repositorio
+Behind the grim darkness of the far future, even a Space Marine needs a little care.
+
+### Features
+
+- **Marine Care:** Look after your Marine's needs and condition.
+- **Chapter Identity:** Choose your Marine and discover his place within the Chapter.
+- **Fallen & Traitors:** Explore the fates of Marines who have fallen from the Emperor's light.
+- **Pixel Art Aesthetic:** A visual experience inspired by retro games and the grimdark atmosphere of Warhammer 40,000.
+- **Browser-Based:** Play directly in your browser, with no installation required.
+
+### Project Structure
 
 ```text
 bolter-buddy/
@@ -33,33 +41,76 @@ bolter-buddy/
     └── code.html
 ```
 
-Cada sección contiene su propia implementación HTML.
+### Play Online
 
-## 🚀 Ejecutar el proyecto
+**[Launch Bolter Buddy](https://agostinellira-ra.github.io/bolter-buddy/)**
 
-El proyecto funciona directamente en el navegador.
+### Technologies
 
-Podés acceder desde GitHub Pages:
-
-**https://agostinellira-ra.github.io/bolter-buddy/**
-
-No requiere instalación ni configuración de un servidor backend para su funcionamiento publicado.
-
-## 🧰 Tecnologías
-
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
 - GitHub Pages
 
-## 🎮 Filosofía del proyecto
+---
 
-Bolter Buddy busca combinar una experiencia sencilla y accesible con el humor, la personalidad y la estética del universo Warhammer 40,000.
+## 🇪🇸 ESPAÑOL
 
-No se trata solamente de mantener vivo a un Marine: se trata de acompañarlo en su servicio, sus victorias, sus dificultades y, eventualmente, su destino.
+### Sobre el proyecto
 
-**For the Emperor!** ⚔️
+**Bolter Buddy** es una experiencia web creada por fans, inspirada en el universo de Warhammer 40,000 y los clásicos juegos de mascotas virtuales.
+
+Cuidá a tu propio Marine Espacial, mantenelo preparado para el servicio, controlá su estado y acompañalo a lo largo de su destino al servicio del Imperio.
+
+En la oscuridad del lejano futuro, incluso un Marine Espacial necesita un poco de cuidado.
+
+### Características
+
+- **Cuidado del Marine:** Atendé sus necesidades y mantené su estado bajo control.
+- **Identidad del Capítulo:** Elegí a tu Marine y descubrí su lugar dentro del Capítulo.
+- **Caídos y Traidores:** Explorá el destino de aquellos Marines que abandonaron la luz del Emperador.
+- **Estética Pixel Art:** Una experiencia visual inspirada en los juegos retro y la atmósfera grimdark de Warhammer 40,000.
+- **Experiencia web:** Jugá directamente desde tu navegador, sin necesidad de instalar nada.
+
+### Estructura del proyecto
+
+El repositorio está organizado en tres secciones independientes:
+
+| Directorio | Contenido |
+|---|---|
+| `inicio_y_cap_tulo/` | Inicio y selección del Capítulo |
+| `cuidado_del_marine/` | Experiencia principal de cuidado |
+| `marines_ca_dos_y_traidores/` | Registro de Marines caídos y traidores |
+
+### Jugar online
+
+**[Abrir Bolter Buddy](https://agostinellira-ra.github.io/bolter-buddy/)**
+
+### Tecnologías
+
+- HTML5
+- CSS3
+- JavaScript
+- GitHub Pages
 
 ---
 
-*Proyecto experimental y de entretenimiento, desarrollado por fans. Warhammer 40,000 y sus propiedades intelectuales pertenecen a sus respectivos titulares.*
+## ⚖️ Disclaimer / Aviso legal
+
+Bolter Buddy is an unofficial fan-made project. It is not affiliated with, endorsed by, or sponsored by Games Workshop.
+
+Bolter Buddy es un proyecto no oficial creado por fans. No está afiliado, respaldado ni patrocinado por Games Workshop.
+
+**Warhammer 40,000, its universe, characters and associated intellectual property belong to their respective owners.**
+
+**Warhammer 40,000, su universo, personajes y propiedad intelectual asociada pertenecen a sus respectivos titulares.**
+
+---
+
+<p align="center">
+  **IN THE GRIM DARKNESS OF THE FAR FUTURE, THERE IS ONLY WAR.**
+  
+  *But your Buddy still needs you.*
+  
+  ⚔️ **FOR THE EMPEROR!** ⚔️
+</p>
